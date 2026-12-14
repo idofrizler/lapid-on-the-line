@@ -1,0 +1,770 @@
+[
+  {
+    "id": "400",
+    "country": "ירדן",
+    "name": "איימן א־ספדי",
+    "latin": "Ayman Safadi",
+    "flag": "🇯🇴",
+    "day": "13",
+    "location": [
+      35.9,
+      31.9
+    ],
+    "role": "סגן ראש הממשלה ושר החוץ וענייני הירדנים בחו״ל",
+    "tier": "post",
+    "summary": "לפיד דיווח כי דיברו על ייצוב האזור, על קידום הסדרים בסוריה ובלבנון ועל חיזוק שיתוף הפעולה במקומות הקדושים.",
+    "bio": "מונה לסגן ראש הממשלה ולשר החוץ באוקטובר 2020; כיהן כשר החוץ גם משנת 2017.",
+    "quote": "דיברנו על הצורך לייצב את האיזור, לנסות להגיע להסדרים בסוריה ובלבנון ולחזק את שיתוף הפעולה במקומות הקדושים.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132148276099158282"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.mfa.gov.jo/Content/Biology"
+      ]
+    ]
+  },
+  {
+    "id": "804",
+    "country": "אוקראינה",
+    "name": "אנדריי סיביה",
+    "latin": "Andrii Sybiha",
+    "flag": "🇺🇦",
+    "day": "13",
+    "location": [
+      30.5,
+      50.4
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "לפיד חזר על תמיכתו בריבונות ובשלמות הטריטוריאלית של אוקראינה. לדבריו, הצוותים פעלו לתאם פגישה.",
+    "bio": "שר החוץ מאז ספטמבר 2024. בעבר שימש שגריר אוקראינה בטורקיה.",
+    "quote": "חזרתי על תמיכתי בזכותה לריבונות ושלמות טריטוריאלית.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132213188087386192"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://mfa.gov.ua/en/persons/andrii-sybiha"
+      ]
+    ]
+  },
+  {
+    "id": "036",
+    "country": "אוסטרליה",
+    "name": "פני וונג",
+    "latin": "Penny Wong",
+    "flag": "🇦🇺",
+    "day": "13",
+    "location": [
+      149,
+      -35.3
+    ],
+    "role": "שרת החוץ",
+    "tier": "post",
+    "summary": "וונג בירכה על הקמת הממשלה. לפי לפיד, הוא הודה לה על מאבק ממשלת אוסטרליה באנטישמיות, והשניים סיכמו להמשיך בשיתוף פעולה.",
+    "bio": "סנאטורית מטעם מפלגת הלייבור. מונתה לשרת החוץ ב־2022, לאחר שכיהנה גם כשרת האוצר והדה־רגולציה.",
+    "quote": "סיכמנו להמשיך לפעול יחד למען האינטרסים המשותפים של המדינות שלנו.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132055035559260653"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.foreignminister.gov.au/minister/penny-wong"
+      ]
+    ]
+  },
+  {
+    "id": "196",
+    "country": "קפריסין",
+    "name": "קונסטנטינוס קומבוס",
+    "latin": "Constantinos Kombos",
+    "flag": "🇨🇾",
+    "day": "13",
+    "location": [
+      33.35,
+      35.15
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "קומבוס בירך על חילופי השלטון בישראל. לפיד תיאר את קפריסין כידידה קרובה וחשובה, והשניים קבעו להיפגש בקרוב.",
+    "bio": "משפטן שהתמחה במשפט האיחוד האירופי. עמד בראש המחלקה למשפטים באוניברסיטת קפריסין.",
+    "quote": "קפריסין היא ידידה קרובה וחשובה של ישראל.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132163633228415131"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.gov.cy/en/resumes/constantinos-kombos/"
+      ]
+    ]
+  },
+  {
+    "id": "826",
+    "country": "בריטניה",
+    "name": "אד מיליבנד",
+    "latin": "Ed Miliband",
+    "flag": "🇬🇧",
+    "day": "12",
+    "location": [
+      -0.1,
+      51.5
+    ],
+    "role": "שר החוץ, חבר העמים והפיתוח",
+    "tier": "post",
+    "summary": "מיליבנד בירך על הקמת הממשלה. לפיד תיאר את הקשר כשותפות אסטרטגית וקרא לתקן ולחזק את היחסים בין המדינות.",
+    "bio": "מונה לשר החוץ ביולי 2026. כיהן בעבר כשר האנרגיה וכמנהיג מפלגת הלייבור.",
+    "quote": "השותפות בין ישראל לבריטניה היא שותפות אסטרטגית",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131849291362697268"
+      ],
+      [
+        "הפוסט באנגלית",
+        "https://x.com/yairlapid/status/2131854494673633349"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.gov.uk/government/people/ed-miliband"
+      ]
+    ]
+  },
+  {
+    "id": "031",
+    "country": "אזרבייג׳ן",
+    "name": "ג׳ייהון בייראמוב",
+    "latin": "Jeyhun Bayramov",
+    "flag": "🇦🇿",
+    "day": "12",
+    "location": [
+      49.8,
+      40.4
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "לפיד הדגיש שאזרבייג׳ן היא שותפה אסטרטגית של ישראל ואת החשיבות של הידוק היחסים.",
+    "bio": "מונה לשר החוץ ביולי 2020. בעל השכלה בכלכלה ובמשפטים, ושימש בעבר סגן שר החינוך.",
+    "quote": "יש חשיבות רבה לחיזוק והעמקת היחסים בין המדינות שלנו.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131805577470943507"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://mfa.gov.az/index.php/en/category/minister"
+      ]
+    ]
+  },
+  {
+    "id": "300",
+    "country": "יוון",
+    "name": "יורגוס יראפטריטיס",
+    "latin": "George Gerapetritis",
+    "flag": "🇬🇷",
+    "day": "12",
+    "location": [
+      23.7,
+      38
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "דיברו על אתגרים אזוריים ועל השותפות בין יוון לישראל. לפיד כתב שסיכמו להיפגש בקרוב.",
+    "bio": "פרופסור למשפט חוקתי באוניברסיטת אתונה. מכהן כשר החוץ מאז יוני 2023.",
+    "quote": "בשיחתנו עסקנו באתגרים השונים באזור ובשותפות החזקה בין המדינות שלנו.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131778652350329325"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.mfa.gr/en/cvs/george-gerapetritis/"
+      ]
+    ]
+  },
+  {
+    "id": "040",
+    "country": "אוסטריה",
+    "name": "ביאטה מיינל־רייזינגר",
+    "latin": "Beate Meinl-Reisinger",
+    "flag": "🇦🇹",
+    "day": "12",
+    "location": [
+      16.4,
+      48.2
+    ],
+    "role": "השרה לענייני אירופה ויחסים בין־לאומיים",
+    "tier": "post",
+    "summary": "השרה בירכה על חילופי השלטון. לפיד כתב שסיכמו לקדם אינטרסים משותפים ולהיפגש בקרוב.",
+    "bio": "מכהנת בתפקיד מאז מרץ 2025. למדה משפטים ועמדה בראש הסיעה הפרלמנטרית של NEOS.",
+    "quote": "אוסטריה היא ידידה קרובה של ישראל ובכוונתנו לפעול יחד למען האינטרסים המשותפים.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131769799747490064"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.bmeia.gv.at/en/the-ministry/the-minister"
+      ]
+    ]
+  },
+  {
+    "id": "688",
+    "country": "סרביה",
+    "name": "מרקו גוריץ׳",
+    "latin": "Marko Đurić",
+    "flag": "🇷🇸",
+    "day": "12",
+    "location": [
+      20.4,
+      44.8
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "גוריץ׳ עדכן על הפיצוץ במתחם התעשייה בבלגרד. לפיד הביע נכונות לסייע לסרביה לפי הצורך.",
+    "bio": "שימש בעבר שגריר סרביה בארצות הברית ועמד בראש צוות המשא ומתן הסרבי מול פרישטינה.",
+    "quote": "ישראל תהיה מוכנה לעזור לסרביה בשעתה הקשה בכל אשר יידרש.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131686603286581267"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.mfa.gov.rs/en/ministry/minister"
+      ]
+    ]
+  },
+  {
+    "id": "818",
+    "country": "מצרים",
+    "name": "בדר עבד אל־עאטי",
+    "latin": "Badr Abdelatty",
+    "flag": "🇪🇬",
+    "day": "11",
+    "location": [
+      31.2,
+      30.05
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "לפיד כתב שהשניים דנו בסוגיות אזוריות וסיכמו להיפגש בקרוב.",
+    "bio": "שימש שגריר מצרים בבלגיה ובלוקסמבורג ונציג מצרים בפני האיחוד האירופי ונאט״ו.",
+    "quote": "דנו בסוגיות האזוריות השונות וסיכמנו להיפגש בקרוב",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131488847594754369"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.cabinet.gov.eg/Hierarchy/Profile/15"
+      ]
+    ]
+  },
+  {
+    "id": "504",
+    "country": "מרוקו",
+    "name": "נאסר בוריטה",
+    "latin": "Nasser Bourita",
+    "flag": "🇲🇦",
+    "day": "11",
+    "location": [
+      -6.8,
+      34
+    ],
+    "role": "שר החוץ, שיתוף הפעולה עם אפריקה והמרוקאים בחו״ל",
+    "tier": "post",
+    "summary": "לפי לפיד, דיברו על חיזוק היחסים, חידוש פעילות פורום הנגב והזדמנויות ואתגרים באזור; סיכמו להיפגש בקרוב.",
+    "bio": "דיפלומט בשירות החוץ המרוקאי שמונה לראשונה לשר החוץ ב־2017.",
+    "quote": "דיברנו על המשך חיזוק היחסים בין המדינות, בדגש על חידוש פעילותו של פורום הנגב",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131456594034540755"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.mre.gov.ma/en/biography-mr-nasser-bourita-minister-foreign-affairs-african-cooperation-and-moroccans-residing"
+      ]
+    ]
+  },
+  {
+    "id": "348",
+    "country": "הונגריה",
+    "name": "אניטה אורבן",
+    "latin": "Anita Orbán",
+    "flag": "🇭🇺",
+    "day": "11",
+    "location": [
+      19.1,
+      47.5
+    ],
+    "role": "סגנית ראש הממשלה ושרת החוץ",
+    "tier": "post",
+    "summary": "לפיד כתב שסיכמו להמשיך לקדם אינטרסים משותפים ולהיפגש בקרוב.",
+    "bio": "כלכלנית ודיפלומטית, שימשה שגרירה מיוחדת לביטחון אנרגטי ומילאה תפקידי ניהול בענפי האנרגיה והתקשורת.",
+    "quote": "סיכמנו כי נמשיך לפעול יחד למען האינטרסים המשותפים וכי ניפגש בקרוב.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131407122353078745"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://kormany.hu/en/government/kulugyminiszter"
+      ]
+    ]
+  },
+  {
+    "id": "EU",
+    "country": "האיחוד האירופי",
+    "name": "קאיה קאלאס",
+    "latin": "Kaja Kallas",
+    "flag": "🇪🇺",
+    "day": "11",
+    "location": [
+      4.35,
+      50.85
+    ],
+    "role": "הנציגה העליונה של האיחוד למדיניות חוץ וביטחון",
+    "tier": "post",
+    "summary": "דיברו על השותפות בין ישראל למדינות אירופה ועל התמודדות משותפת עם אתגרים אזוריים. לפיד כתב שסיכמו להיפגש בקרוב.",
+    "bio": "כיהנה כראש ממשלת אסטוניה בשנים 2021 עד 2024. בתפקידה הנוכחי היא גם סגנית נשיאת הנציבות האירופית.",
+    "quote": "דיברנו על חשיבות השותפות החזקה בין ישראל למדינות אירופה",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131275273186545671"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://commission.europa.eu/about/organisation/college-commissioners/kaja-kallas_en"
+      ]
+    ]
+  },
+  {
+    "id": "840",
+    "country": "ארצות הברית",
+    "name": "מרקו רוביו",
+    "latin": "Marco Rubio",
+    "flag": "🇺🇸",
+    "day": "10",
+    "dateLabel": "מועד השיחה",
+    "location": [
+      -77,
+      38.9
+    ],
+    "role": "מזכיר המדינה",
+    "tier": "post",
+    "summary": "לפיד דיווח על שיחה בנוגע לעבודה משותפת על אתגרים והזדמנויות באזור, ועל הסכמה להיפגש בקרוב.",
+    "bio": "מזכיר המדינה מאז ינואר 2025. שימש קודם לכן סנאטור מטעם פלורידה.",
+    "quote": "ניהלנו שיחה חמה, שבמהלכה הבענו ציפייה לעבודה משותפת בהתמודדות עם האתגרים השונים ובמימוש ההזדמנויות באזור.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131162495176016316"
+      ],
+      [
+        "הפוסט באנגלית",
+        "https://x.com/yairlapid/status/2131165112337826206"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.state.gov/biographies/marco-rubio/"
+      ]
+    ]
+  },
+  {
+    "id": "784",
+    "country": "איחוד האמירויות",
+    "name": "עבדאללה בן זאיד אל נהיאן",
+    "latin": "Abdullah bin Zayed Al Nahyan",
+    "flag": "🇦🇪",
+    "day": "10",
+    "dateLabel": "מועד השיחה",
+    "location": [
+      54.4,
+      24.5
+    ],
+    "role": "סגן ראש הממשלה ושר החוץ",
+    "tier": "post",
+    "summary": "דיברו על היחסים בין המדינות ועל התפתחויות אזוריות ובין־לאומיות. השר הזמין את לפיד לבקר באמירויות.",
+    "bio": "מכהן כשר החוץ מאז 2006 וכסגן ראש הממשלה מאז 2024.",
+    "quote": "דנו ביחסים הבילטרליים בין המדינות, וכן בהתפתחויות האזוריות והבינלאומיות האחרונות.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131140130555482180"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.mofa.gov.ae/en/the-ministry/the-ministers/minister-of-foreign-affairs-and-international-cooperation/the-minister-biography"
+      ]
+    ]
+  },
+  {
+    "id": "380",
+    "country": "איטליה",
+    "name": "אנטוניו טאיאני",
+    "latin": "Antonio Tajani",
+    "flag": "🇮🇹",
+    "day": "14",
+    "location": [
+      12.5,
+      41.9
+    ],
+    "role": "סגן ראש הממשלה ושר החוץ",
+    "tier": "post",
+    "summary": "לפי לפיד, דיברו על חיזוק היחסים וקבעו להיפגש. טאיאני הוסיף שקרא לקדם את תוכנית השלום ולהבטיח הגעת סיוע הומניטרי לעזה.",
+    "bio": "לשעבר עיתונאי, חבר הפרלמנט האירופי ונציב אירופי לענייני תחבורה.",
+    "quote": "דיברנו על חשיבות הידוק היחסים בין המדינות שלנו. סיכמנו שניפגש בקרוב.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132376891902530031"
+      ],
+      [
+        "דיווח ANSA",
+        "https://www.ansa.it/english/news/politics/2026/12/14/tajani-speaks-to-lapid-calls-for-acceleration-of-gaza-peace-plan_91dab0d2-feca-48c8-b899-2af113868290.html"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.esteri.it/en/ministero/ministro/"
+      ]
+    ]
+  },
+  {
+    "id": "578",
+    "country": "נורווגיה",
+    "name": "אספן בארת איידה",
+    "latin": "Espen Barth Eide",
+    "flag": "🇳🇴",
+    "day": "13",
+    "location": [
+      10.75,
+      59.9
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "איידה בירך על חילופי השלטון. לפיד כתב שדיברו על חיזוק היחסים ועל ביטחון אזרחי ישראל והמזרח התיכון.",
+    "bio": "מכהן כשר החוץ מאז אוקטובר 2023. היה קודם שר האקלים והסביבה וכיהן בעבר גם כשר ההגנה.",
+    "quote": "דנו באפשרויות וההזדמנויות לחזק את היחסים בין המדינות ובחשיבות השמירה על ביטחון אזרחי ישראל והמזרח התיכון.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132222919111745681"
+      ],
+      [
+        "דיווח הטיימס אוף ישראל",
+        "https://www.timesofisrael.com/norways-fm-says-very-ready-to-give-eisenkot-government-a-chance-hopes-to-visit-israel/"
+      ],
+      [
+        "דיווח מעריב",
+        "https://www.maariv.co.il/breaking-news/article-1398389"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.regjeringen.no/en/dep/ud/organisation/minister-of-foreign-affairs-espen-espen-barth-eide/id3000220/"
+      ]
+    ]
+  },
+  {
+    "id": "528",
+    "country": "הולנד",
+    "name": "טום ברנדסן",
+    "latin": "Tom Berendsen",
+    "flag": "🇳🇱",
+    "day": "13",
+    "location": [
+      4.3,
+      52.1
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "ברנדסן בירך על חילופי השלטון. לפיד הדגיש את הצורך בדיאלוג גם כשיש חילוקי דעות, והשניים סיכמו להיפגש.",
+    "bio": "מונה לשר החוץ בפברואר 2026. כיהן בפרלמנט האירופי בין 2019 ל־2026.",
+    "quote": "עלינו להיות בדיאלוג מתמיד עם שותפות אסטרטגיות שלנו גם אם יש בנינו חילוקי דעות.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132172294508429563"
+      ],
+      [
+        "דיווח על השיחה",
+        "https://israelnewsservice.com/news/Fu3JwaRJ52VWmiWwtpj2"
+      ],
+      [
+        "אימות נוסף ב־Ynetnews",
+        "https://www.ynetnews.com/article/sjz3h3aemx"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.government.nl/government/members-of-cabinet/tom-berendsen"
+      ]
+    ]
+  },
+  {
+    "id": "356",
+    "country": "הודו",
+    "name": "ס׳ ג׳אישנקר",
+    "latin": "S. Jaishankar",
+    "flag": "🇮🇳",
+    "day": "13",
+    "location": [
+      77.2,
+      28.6
+    ],
+    "role": "השר לענייני חוץ",
+    "tier": "post",
+    "summary": "לפיד כתב שסיכמו לפעול לחידוש שיתוף הפעולה במסגרת I2U2. ג׳אישנקר הזמין אותו לביקור בהודו.",
+    "bio": "שר החוץ מאז מאי 2019. שימש מזכיר משרד החוץ ושגריר הודו בארצות הברית ובסין.",
+    "quote": "שר החוץ הזמין אותי לביקור בהודו וסיכמנו שנפעל להיפגש בקרוב",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132114187036004560"
+      ],
+      [
+        "דיווח News18",
+        "https://www.news18.com/world/look-forward-to-working-together-jaishankar-speaks-to-new-israeli-foreign-minister-yair-lapid-invites-him-to-visit-india-ws-rt-10465261.html"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.mea.gov.in/eam"
+      ]
+    ]
+  },
+  {
+    "id": "276",
+    "country": "גרמניה",
+    "name": "יוהאן ואדפול",
+    "latin": "Johann Wadephul",
+    "flag": "🇩🇪",
+    "day": "12",
+    "location": [
+      13.4,
+      52.5
+    ],
+    "role": "שר החוץ הפדרלי",
+    "tier": "post",
+    "summary": "לפיד כתב שדיברו על ההתפתחויות לאחר הפיצוץ בבלגרד ועל אתגרי ביטחון משותפים. השניים קבעו להיפגש.",
+    "bio": "שר החוץ מאז מאי 2025 וחבר הבונדסטאג מאז 2009. בהכשרתו עורך דין.",
+    "quote": "עוד שוחחנו על אתגרי הביטחון המשותפים. סיכמנו שניפגש בקרוב.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131693690259399150"
+      ],
+      [
+        "הפוסט באנגלית",
+        "https://x.com/yairlapid/status/2131717341092491660"
+      ],
+      [
+        "הודעת משרד החוץ הגרמני",
+        "https://www.auswaertiges-amt.de/en/newsroom/news/2814968-2814968"
+      ],
+      [
+        "דיווח ynet",
+        "https://www.ynet.co.il/news/article/bjpnwj9eme"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.auswaertiges-amt.de/en/about-us/leadership-federal-foreign-office/foreign-minister-wadephul"
+      ]
+    ]
+  },
+  {
+    "id": "203",
+    "country": "צ׳כיה",
+    "name": "פטר מצ׳ינקה",
+    "latin": "Petr Macinka",
+    "flag": "🇨🇿",
+    "day": "12",
+    "location": [
+      14.43,
+      50.08
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "לפיד כתב ששוחחו על קידום האינטרסים המשותפים של ישראל וצ׳כיה.",
+    "bio": "מונה לשר החוץ בדצמבר 2025. לפני כן שימש מנהל במכון ואצלב קלאוס ונבחר לפרלמנט הצ׳כי.",
+    "quote": "נפעל ביחד בשביל לקדם את האינטרסים המשותפים של המדינות שלנו.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131789889561629093"
+      ],
+      [
+        "הודעת משרד החוץ הישראלי",
+        "https://nitter.gq/IsraelMFA/status/2131807342572515721"
+      ],
+      [
+        "דיווח רדיו פראג",
+        "https://cesky.radio.cz/macinka-navrhne-ucast-noveho-izraelskeho-ministra-zahranici-na-jednani-v-bruselu-8905171"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://mzv.gov.cz/jnp/en/about_the_ministry/organization_of_the_ministry/minister/petr_macinka.html"
+      ]
+    ]
+  },
+  {
+    "id": "250",
+    "country": "צרפת",
+    "name": "ז׳אן־נואל בארו",
+    "latin": "Jean-Noël Barrot",
+    "flag": "🇫🇷",
+    "day": "11",
+    "dateLabel": "מועד הדיווח",
+    "location": [
+      2.35,
+      48.86
+    ],
+    "role": "שר אירופה והחוץ",
+    "tier": "report",
+    "summary": "לפי דיווחים, השניים שוחחו וסיכמו להיפגש בקרוב. לא נמצא תיאור ישיר של השיחה בחשבון לפיד.",
+    "bio": "כלכלן ששימש שר משנה לענייני אירופה, ושר משנה לענייני דיגיטל קודם לכן.",
+    "sources": [
+      [
+        "דיווח אנאדולו",
+        "https://aa.com.tr/en/middle-east/israels-new-foreign-minister-holds-calls-with-us-eu-gulf-counterparts/4155437"
+      ],
+      [
+        "אימות נוסף בג׳רוזלם פוסט",
+        "https://www.jpost.com/israel-news/article-918006"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.diplomatie.gouv.fr/en/the-ministry/ministers/jean-noel-barrot"
+      ]
+    ]
+  },
+  {
+    "id": "048",
+    "country": "בחריין",
+    "name": "עבד אל־לטיף א־זיאני",
+    "latin": "Abdullatif bin Rashid Al Zayani",
+    "flag": "🇧🇭",
+    "day": "11",
+    "location": [
+      50.6,
+      26.2
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "לפיד תיאר שיחה חמה על חיזוק היחסים ועל אתגרים והזדמנויות באזור.",
+    "bio": "מונה לשר החוץ בפברואר 2020. כיהן כמזכ״ל מועצת שיתוף הפעולה של מדינות המפרץ בשנים 2011 עד 2020.",
+    "quote": "קיימנו שיחה חמה וחברית שעסקה בחשיבות חיזוק היחסים בין המדינות ובאתגרים וההזדמנויות באזור.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131151301664739567"
+      ],
+      [
+        "דיווח הטיימס אוף ישראל",
+        "https://www.timesofisrael.com/liveblog_entry/lapid-has-warm-and-friendly-conversation-with-bahrains-fm/"
+      ],
+      [
+        "דיווח מעריב",
+        "https://www.maariv.co.il/breaking-news/article-1397562"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.mbma.gov.bh/our-leadership/his-excellency-dr-abdullatif-bin-rashid-al-zayani/"
+      ]
+    ]
+  },
+  {
+    "id": "191",
+    "country": "קרואטיה",
+    "name": "גורדן גרליץ׳ רדמן",
+    "latin": "Gordan Grlić Radman",
+    "flag": "🇭🇷",
+    "day": "12",
+    "location": [
+      15.98,
+      45.8
+    ],
+    "role": "שר החוץ והעניינים האירופיים",
+    "tier": "post",
+    "summary": "השר בירך על חילופי השלטון. השניים דיברו על חיזוק היחסים בין ישראל לקרואטיה.",
+    "bio": "מכהן כשר החוץ מאז יולי 2019. קודם לכן כיהן כשגריר קרואטיה בגרמניה ובהונגריה.",
+    "quote": "דנו בחשיבות חיזוק היחסים בין שתי המדינות שלנו.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2131829085223428468"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://mvep.gov.hr/the-ministry/minister/22803"
+      ]
+    ]
+  },
+  {
+    "id": "705",
+    "country": "סלובניה",
+    "name": "טונה קייזר",
+    "latin": "Tone Kajzer",
+    "flag": "🇸🇮",
+    "day": "13",
+    "location": [
+      14.51,
+      46.06
+    ],
+    "role": "שר החוץ והעניינים האירופיים",
+    "tier": "post",
+    "summary": "קייזר בירך את לפיד על המינוי. לפיד הודה על תמיכת סלובניה בישראל, והשניים סיכמו לפעול לתיאום פגישה.",
+    "bio": "דיפלומט ותיק ששירת בין השאר כשגריר סלובניה בפינלנד ובאסטוניה.",
+    "quote": "בין המדינות שלנו יש שותפות חשובה וסיכמנו שנפעל להיפגש.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132208545282297998"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://www.gov.si/en/state-administration/ministries/ministry-of-foreign-and-european-affairs/about-the-ministry/tone-kajzer/"
+      ]
+    ]
+  },
+  {
+    "id": "233",
+    "country": "אסטוניה",
+    "name": "מרגוס צחקנה",
+    "latin": "Margus Tsahkna",
+    "flag": "🇪🇪",
+    "day": "13",
+    "location": [
+      24.75,
+      59.44
+    ],
+    "role": "שר החוץ",
+    "tier": "post",
+    "summary": "צחקנה בירך על הקמת הממשלה. השניים דיברו על שיפור היחסים ועל הזדמנויות משותפות וסיכמו להיפגש.",
+    "bio": "כיהן בעבר כשר ההגנה וכשר לענייני הגנה סוציאלית.",
+    "quote": "שוחחנו על הדרכים לשפר את היחסים בין המדינות שלנו וההזדמנויות המשותפות.",
+    "sources": [
+      [
+        "לפוסט המקורי ב־X",
+        "https://x.com/yairlapid/status/2132201129182188016"
+      ],
+      [
+        "ביוגרפיה רשמית",
+        "https://valitsus.ee/en/prime-minister-ministers/minister-foreign-affairs-margus-tsahkna"
+      ]
+    ]
+  }
+]
