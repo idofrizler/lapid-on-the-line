@@ -9,9 +9,9 @@
   --cp-text: #242424;
   --cp-text-muted: #5c5c5c;
   --cp-text-soft: #6f6f6f;
-  --cp-accent: #37474f;
-  --cp-accent-hover: #263238;
-  --cp-accent-soft: rgba(55, 71, 79, 0.08);
+  --cp-accent: #2563eb;
+  --cp-accent-hover: #1d4ed8;
+  --cp-accent-soft: rgba(37, 99, 235, 0.09);
   --cp-accent-fg: #ffffff;
   --cp-success: #16a34a;
   --cp-danger: #dc2626;
@@ -22,7 +22,7 @@
   --cp-panel: rgba(255, 255, 255, 0.86);
   --cp-panel-strong: rgba(255, 255, 255, 0.96);
   --cp-sheen: rgba(255, 255, 255, 0.55);
-  --cp-highlight: rgba(55, 71, 79, 0.16);
+  --cp-highlight: rgba(37, 99, 235, 0.24);
 }
 html[data-theme="dark"] {
   color-scheme: dark;
@@ -35,9 +35,9 @@ html[data-theme="dark"] {
   --cp-text: #dedede;
   --cp-text-muted: #919191;
   --cp-text-soft: #b0b0b0;
-  --cp-accent: #bdcbd3;
-  --cp-accent-hover: #dae3e8;
-  --cp-accent-soft: rgba(189, 203, 211, 0.14);
+  --cp-accent: #79b4ff;
+  --cp-accent-hover: #a4cdff;
+  --cp-accent-soft: rgba(121, 180, 255, 0.14);
   --cp-accent-fg: #1a1a1a;
   --cp-success: #4ade80;
   --cp-danger: #f87171;
@@ -48,7 +48,7 @@ html[data-theme="dark"] {
   --cp-panel: rgba(41, 41, 41, 0.72);
   --cp-panel-strong: rgba(41, 41, 41, 0.96);
   --cp-sheen: rgba(255, 255, 255, 0.04);
-  --cp-highlight: rgba(189, 203, 211, 0.16);
+  --cp-highlight: rgba(121, 180, 255, 0.26);
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--cp-bg); color: var(--cp-text); font-family: "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif; }
@@ -100,15 +100,15 @@ h1 em::after { content: ''; position: absolute; bottom: -6px; right: 0; width: 1
 .globe-sphere { fill: url(#ocean); stroke: var(--cp-border-strong); stroke-width: .5; }
 .graticule { fill: none; stroke: var(--cp-border-strong); stroke-width: .5; opacity: .24; pointer-events: none; }
 .land { fill: var(--cp-bg-elevated); stroke: var(--cp-border-strong); stroke-width: .45; stroke-linejoin: round; transition: fill .25s, opacity .25s; }
-.land.contacted { fill: var(--cp-highlight); stroke: var(--cp-accent); stroke-width: .7; cursor: pointer; }
+.land.contacted { fill: var(--cp-highlight); stroke: var(--cp-accent); stroke-width: .9; cursor: pointer; }
 .land.selected { fill: var(--cp-accent); opacity: .75; }
 .land.contacted:hover { fill: var(--cp-accent); opacity: .7; }
-.connection { fill: none; stroke: var(--cp-accent); stroke-width: .8; opacity: .32; pointer-events: none; }
+.connection { fill: none; stroke: var(--cp-accent); stroke-width: 1; opacity: .48; pointer-events: none; }
 .connection.active { opacity: .9; stroke-width: 1.7; stroke-dasharray: 4 5; animation: flow 12s linear infinite; }
 @keyframes flow { to { stroke-dashoffset: -120; } }
 .marker { cursor: pointer; }
 .marker circle { fill: var(--cp-accent); stroke: var(--cp-bg-elevated); stroke-width: 1.6; }
-.marker .halo { fill: var(--cp-accent); opacity: .12; stroke: none; }
+.marker .halo { fill: var(--cp-accent); opacity: .18; stroke: none; }
 .origin circle { fill: var(--cp-accent); stroke: var(--cp-bg-elevated); stroke-width: 2; }
 .origin text { font-size: 11px; font-weight: 700; fill: var(--cp-text); paint-order: stroke; stroke: var(--cp-bg); stroke-width: 4; stroke-linejoin: round; }
 .globe-shading { fill: url(#shade); pointer-events: none; }
