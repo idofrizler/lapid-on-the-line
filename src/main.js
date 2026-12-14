@@ -86,7 +86,6 @@ $('#app').innerHTML = `
             <g id="markers"></g>
             <g class="origin"><circle r="6"/><text dx="13" dy="4">ישראל</text></g>
           </svg>
-          <div class="globe-tag"><span class="flag">🇮🇱</span><div><b>מישראל, באהבה.</b><small>25 מדינות. טלפון אחד.</small></div><span class="tag-line"></span></div>
           <div class="globe-bottom">
             <div class="globe-controls" aria-label="בקרת גלובוס">
               <button id="zoom-out" class="icon-btn" aria-label="הקטנת הגלובוס">${icon('minus')}</button>

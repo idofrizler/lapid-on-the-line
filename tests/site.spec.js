@@ -108,6 +108,11 @@ test('mobile defaults to light even on a dark system and retains the theme toggl
   await page.setViewportSize({ width: 390, height: 844 });
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
   await expect(page.locator('.top-nav')).not.toContainText('על הפרויקט');
+  await expect(page.locator('.hero')).not.toContainText('מישראל, באהבה');
+  const globe = await page.locator('.globe-sphere').boundingBox();
+  const controls = await page.locator('.globe-controls').boundingBox();
+  expect(globe.y).toBeLessThan(440);
+  expect(controls.y + controls.height).toBeLessThan(844);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.locator('#theme-button').click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
