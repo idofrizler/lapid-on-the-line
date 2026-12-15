@@ -102,6 +102,56 @@ test('keyboard markers and alternate list view remain functional', async ({ page
   await expect(page.locator('#detail-title')).toHaveText('ארצות הברית');
 });
 
+test('two-finger pinch zooms only the globe and resumes one-finger rotation', async ({ page, context }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  const client = await context.newCDPSession(page);
+  await client.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 3 });
+  const touch = (type, points) => client.send('Input.dispatchTouchEvent', {
+    type,
+    touchPoints: points.map(([id, x, y]) => ({ id, x, y })),
+  });
+  const radius = () => page.locator('#clip-circle').getAttribute('r').then(Number);
+  const initialRadius = await radius();
+  const coordinates = await page.locator('#coordinates').textContent();
+  await touch('touchStart', [[1, 160, 530]]);
+  await touch('touchStart', [[1, 160, 530], [2, 220, 530]]);
+  await touch('touchMove', [[1, 100, 530], [2, 280, 530]]);
+  await expect(page.locator('#zoom-in')).toBeDisabled();
+  expect(await radius()).toBeGreaterThan(initialRadius);
+  await expect(page.locator('#coordinates')).toHaveText(coordinates);
+  expect(await page.evaluate(() => visualViewport.scale)).toBe(1);
+  await touch('touchEnd', [[2, 280, 530]]);
+  await touch('touchMove', [[1, 125, 530]]);
+  await expect(page.locator('#coordinates')).not.toHaveText(coordinates);
+  await touch('touchEnd', []);
+  await expect(page.locator('#detail-dialog')).not.toBeVisible();
+  await page.locator('#reset-globe').click();
+  await touch('touchStart', [[1, 100, 530], [2, 280, 530]]);
+  await touch('touchMove', [[1, 180, 530], [2, 200, 530]]);
+  await expect(page.locator('#zoom-out')).toBeDisabled();
+  expect(await radius()).toBeLessThan(initialRadius);
+  await touch('touchEnd', []);
+  await expect(page.locator('#detail-dialog')).not.toBeVisible();
+});
+
+test('cancelled touch gestures do not leave the globe stuck', async ({ page, context }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  const client = await context.newCDPSession(page);
+  await client.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 2 });
+  await client.send('Input.dispatchTouchEvent', {
+    type: 'touchStart',
+    touchPoints: [{ id: 1, x: 160, y: 530 }, { id: 2, x: 220, y: 530 }],
+  });
+  await client.send('Input.dispatchTouchEvent', { type: 'touchCancel', touchPoints: [] });
+  await expect(page.locator('#globe')).not.toHaveClass('dragging');
+  await expect(page.locator('#detail-dialog')).not.toBeVisible();
+  const before = await page.locator('#coordinates').textContent();
+  await client.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ id: 3, x: 180, y: 530 }] });
+  await client.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ id: 3, x: 220, y: 530 }] });
+  await client.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  await expect(page.locator('#coordinates')).not.toHaveText(before);
+});
+
 test('mobile defaults to light even on a dark system and retains the theme toggle', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' });
   await page.goto('/');

@@ -62,7 +62,7 @@ $('#app').innerHTML = `
       <div class="globe-area">
         <div class="globe-wrap">
           <div class="globe-topline mono"><span>CONNECTIONS WITHOUT BORDERS</span><span id="coordinates">32° N / 35° E</span></div>
-          <svg id="globe" viewBox="0 0 680 680" tabindex="0" role="group" aria-label="גלובוס אינטראקטיבי. גררו לסיבוב, השתמשו בחצים או בחרו מדינה. מקשי פלוס ומינוס לשינוי גודל.">
+          <svg id="globe" viewBox="0 0 680 680" tabindex="0" role="group" aria-label="גלובוס אינטראקטיבי. גררו לסיבוב, צבטו בשתי אצבעות להגדלה, השתמשו בחצים או בחרו מדינה. מקשי פלוס ומינוס לשינוי גודל.">
             <defs>
               <radialGradient id="ocean" cx="32%" cy="28%" r="80%">
                 <stop offset="0%" style="stop-color:var(--cp-surface)"/>
@@ -94,7 +94,7 @@ $('#app').innerHTML = `
               <button id="rotation-button" class="icon-btn" aria-label="עצירת סיבוב אוטומטי"></button>
               <button id="reset-globe" class="icon-btn" aria-label="איפוס הגלובוס">${icon('reset')}</button>
             </div>
-            <div class="globe-instruction">${icon('move')} העולם בכף היד שלכם. גררו, סובבו, גלו.</div>
+            <div class="globe-instruction">${icon('move')} גררו לסיבוב · צבטו להגדלה · לחצו לגלות</div>
           </div>
           <div id="map-tooltip" class="map-tooltip" hidden></div>
         </div>
@@ -223,6 +223,8 @@ let lastFrame = 0;
 let drag = null;
 let dragged = false;
 let focusVersion = 0;
+const pointers = new Map();
+let pinch = null;
 
 function redraw() {
   if (!projection) return;
@@ -307,22 +309,54 @@ function focusGlobe(location) {
   focusAnimation = requestAnimationFrame(step);
 }
 
-function zoomBy(amount) {
-  state.zoom = Math.max(.75, Math.min(1.6, Math.round((state.zoom + amount) * 100) / 100));
+function setZoom(value) {
+  state.zoom = Math.max(.75, Math.min(1.6, value));
   projection.scale(252 * state.zoom);
   redraw();
 }
 
+function zoomBy(amount) {
+  setZoom(Math.round((state.zoom + amount) * 100) / 100);
+}
+
+function pointerDistance() {
+  const [first, second] = [...pointers.values()];
+  return Math.hypot(first.x - second.x, first.y - second.y);
+}
+
+function rebaseGesture() {
+  drag = null;
+  pinch = null;
+  if (pointers.size >= 2) {
+    pinch = { distance: Math.max(1, pointerDistance()), zoom: state.zoom };
+  } else if (pointers.size === 1) {
+    const [pointer, point] = pointers.entries().next().value;
+    drag = { ...point, pointer, rotation: projection.rotate() };
+  }
+  svg.classList.toggle('dragging', pointers.size > 0);
+}
+
 svg.addEventListener('pointerdown', (event) => {
-  if (event.button !== 0 || drag) return;
+  if (event.button !== 0) return;
   setRotating(false);
   cancelFocus();
-  drag = { x: event.clientX, y: event.clientY, rotation: projection.rotate(), pointer: event.pointerId, target: event.target };
-  dragged = false;
+  if (!pointers.size) dragged = false;
+  pointers.set(event.pointerId, { x: event.clientX, y: event.clientY, target: event.target });
+  if (pointers.size > 1) dragged = true;
+  rebaseGesture();
   svg.setPointerCapture(event.pointerId);
-  svg.classList.add('dragging');
+  $('#map-tooltip').hidden = true;
 });
 svg.addEventListener('pointermove', (event) => {
+  const pointer = pointers.get(event.pointerId);
+  if (pointer) {
+    pointer.x = event.clientX;
+    pointer.y = event.clientY;
+    if (pinch) {
+      setZoom(pinch.zoom * pointerDistance() / pinch.distance);
+      return;
+    }
+  }
   if (drag && drag.pointer === event.pointerId) {
     const dx = event.clientX - drag.x;
     const dy = event.clientY - drag.y;
@@ -344,19 +378,19 @@ svg.addEventListener('pointermove', (event) => {
   tooltip.style.top = `${event.clientY - bounds.top - 44}px`;
   tooltip.hidden = false;
 });
-svg.addEventListener('pointerup', (event) => {
-  if (!drag || drag.pointer !== event.pointerId) return;
-  const target = drag.target.closest('[data-contact], [data-country]');
+function endPointer(event, cancelled = false) {
+  if (!pointers.has(event.pointerId)) return;
+  const target = drag?.target.closest('[data-contact], [data-country]');
   const id = target?.dataset.contact || target?.dataset.country;
-  const activate = !dragged && visible.some((c) => c.id === id);
-  drag = null;
-  svg.classList.remove('dragging');
+  const activate = !cancelled && !dragged && pointers.size === 1 && visible.some((c) => c.id === id);
+  pointers.delete(event.pointerId);
+  rebaseGesture();
   if (svg.hasPointerCapture(event.pointerId)) svg.releasePointerCapture(event.pointerId);
   if (activate) showContact(id);
-});
-const endDrag = () => { drag = null; svg.classList.remove('dragging'); };
-svg.addEventListener('pointercancel', endDrag);
-svg.addEventListener('lostpointercapture', endDrag);
+}
+svg.addEventListener('pointerup', (event) => endPointer(event));
+svg.addEventListener('pointercancel', (event) => endPointer(event, true));
+svg.addEventListener('lostpointercapture', (event) => endPointer(event, true));
 svg.addEventListener('pointerleave', () => { $('#map-tooltip').hidden = true; });
 svg.addEventListener('keydown', (event) => {
   if (['Enter', ' '].includes(event.key) && event.target.dataset.contact) {
